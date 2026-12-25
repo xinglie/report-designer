@@ -37,8 +37,8 @@
         },
         "elements": [
             {
-                "id": "mywmda5zdk_142",
-                "type": "svg/c3ztn",
+                "id": "wng_142",
+                "type": "svg/a0qf19",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -53,7 +53,7 @@
                     "locked": false,
                     "animations": [
                         {
-                            "arb5n": "infinite",
+                            "zmaq1": "infinite",
                             "fn": "linear",
                             "delay": 0,
                             "duration": 1,
@@ -65,8 +65,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_106",
-                "type": "bakx5",
+                "id": "wng_106",
+                "type": "a093ev",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -83,7 +83,7 @@
                     "locked": false,
                     "animations": [
                         {
-                            "arb5n": "infinite",
+                            "zmaq1": "infinite",
                             "fn": "linear",
                             "delay": 0,
                             "duration": 1,
@@ -95,8 +95,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_107",
-                "type": "cgo8w",
+                "id": "wng_107",
+                "type": "a11mjz",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -130,7 +130,7 @@
                     "locked": false,
                     "animations": [
                         {
-                            "arb5n": "infinite",
+                            "zmaq1": "infinite",
                             "fn": "linear",
                             "delay": 2,
                             "duration": 1,
@@ -142,8 +142,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_108",
-                "type": "cg5zn",
+                "id": "wng_108",
+                "type": "a1147o",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -162,7 +162,7 @@
                     "locked": false,
                     "animations": [
                         {
-                            "arb5n": "infinite",
+                            "zmaq1": "infinite",
                             "fn": "linear",
                             "delay": 0,
                             "duration": 1,
@@ -171,7 +171,7 @@
                             "use": "shakeY"
                         },
                         {
-                            "arb5n": "infinite",
+                            "zmaq1": "infinite",
                             "fn": "linear",
                             "delay": 0,
                             "duration": 1.52,
@@ -183,8 +183,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_109",
-                "type": "bakx5",
+                "id": "wng_109",
+                "type": "a093ev",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -203,7 +203,7 @@
                     "locked": false,
                     "animations": [
                         {
-                            "arb5n": "infinite",
+                            "zmaq1": "infinite",
                             "fn": "linear",
                             "delay": 0,
                             "duration": 1,
@@ -215,8 +215,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_110",
-                "type": "cgo8w",
+                "id": "wng_110",
+                "type": "a11mjz",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -252,7 +252,7 @@
                     "locked": false,
                     "animations": [
                         {
-                            "arb5n": "infinite",
+                            "zmaq1": "infinite",
                             "fn": "linear",
                             "delay": 2,
                             "duration": 1,
@@ -264,8 +264,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_111",
-                "type": "cg5zn",
+                "id": "wng_111",
+                "type": "a1147o",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -286,7 +286,7 @@
                     "locked": false,
                     "animations": [
                         {
-                            "arb5n": "infinite",
+                            "zmaq1": "infinite",
                             "fn": "linear",
                             "delay": 0,
                             "duration": 1,
@@ -295,7 +295,7 @@
                             "use": "shakeY"
                         },
                         {
-                            "arb5n": "infinite",
+                            "zmaq1": "infinite",
                             "fn": "linear",
                             "delay": 0,
                             "duration": 1.52,
@@ -307,8 +307,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_144",
-                "type": "cgo8w",
+                "id": "wng_144",
+                "type": "a11mjz",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -342,7 +342,7 @@
                     "locked": false,
                     "animations": [
                         {
-                            "arb5n": 3,
+                            "zmaq1": 3,
                             "fn": "cubic-bezier(0.73,-0.02,0.25,0.99)",
                             "delay": 1.5,
                             "duration": 0.8,

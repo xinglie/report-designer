@@ -18,8 +18,8 @@
         "g": [],
         "elements": [
             {
-                "id": "mywmda5zdk_133",
-                "type": "a4hle",
+                "id": "wng_133",
+                "type": "z2fe4",
                 "props": {
                     "rows": [
                         {
@@ -29,8 +29,8 @@
                                     "width": 791,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_142",
-                                            "type": "aa2f5",
+                                            "id": "wng_142",
+                                            "type": "z815h",
                                             "props": {
                                                 "ext": {},
                                                 "x": 580,
@@ -87,8 +87,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_360",
-                "type": "a3zc5",
+                "id": "wng_360",
+                "type": "z1x1t",
                 "props": {
                     "rows": [
                         {
@@ -98,8 +98,8 @@
                                     "width": 791,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_387",
-                                            "type": "bakx5",
+                                            "id": "wng_387",
+                                            "type": "a093ev",
                                             "props": {
                                                 "x": 44,
                                                 "y": 10,
@@ -113,8 +113,8 @@
                                             }
                                         },
                                         {
-                                            "id": "mywmda5zdk_533",
-                                            "type": "bakx5",
+                                            "id": "wng_533",
+                                            "type": "a093ev",
                                             "props": {
                                                 "x": 451,
                                                 "y": 10,
@@ -128,8 +128,8 @@
                                             }
                                         },
                                         {
-                                            "id": "mywmda5zdk_571",
-                                            "type": "b9ken",
+                                            "id": "wng_571",
+                                            "type": "a082q9",
                                             "props": {
                                                 "x": 273,
                                                 "y": -17,
@@ -191,8 +191,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_607",
-                "type": "b9ken",
+                "id": "wng_607",
+                "type": "a082q9",
                 "props": {
                     "x": 283,
                     "y": 58,
@@ -222,8 +222,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_653",
-                "type": "ba2nw",
+                "id": "wng_653",
+                "type": "a08l2k",
                 "props": {
                     "x": 266,
                     "y": 115,
@@ -243,8 +243,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_691",
-                "type": "b9ken",
+                "id": "wng_691",
+                "type": "a082q9",
                 "props": {
                     "x": 267,
                     "y": 938,
@@ -274,8 +274,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_710",
-                "type": "a0fje",
+                "id": "wng_710",
+                "type": "yu9x8",
                 "props": {
                     "rows": [
                         {

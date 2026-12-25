@@ -21,8 +21,8 @@
         "g": [],
         "elements": [
             {
-                "id": "mywmda5zdk_353",
-                "type": "a1g1w",
+                "id": "wng_353",
+                "type": "yvsy5",
                 "unit": "pc",
                 "props": {
                     "rows": [
@@ -39,8 +39,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_591",
-                                            "type": "b9ken",
+                                            "id": "wng_591",
+                                            "type": "a082q9",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 10.578,
@@ -94,8 +94,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_481",
-                                            "type": "b9ken",
+                                            "id": "wng_481",
+                                            "type": "a082q9",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 0.313,
@@ -144,8 +144,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_535",
-                                            "type": "b9ken",
+                                            "id": "wng_535",
+                                            "type": "a082q9",
                                             "unit": "pc",
                                             "props": {
                                                 "pinX": false,
@@ -196,8 +196,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_563",
-                                            "type": "b9ken",
+                                            "id": "wng_563",
+                                            "type": "a082q9",
                                             "unit": "pc",
                                             "props": {
                                                 "pinX": false,
@@ -253,8 +253,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_364",
-                                            "type": "b9ken",
+                                            "id": "wng_364",
+                                            "type": "a082q9",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 0.656,
@@ -308,8 +308,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_382",
-                                            "type": "b9ken",
+                                            "id": "wng_382",
+                                            "type": "a082q9",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 0.688,
@@ -363,8 +363,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_385",
-                                            "type": "b9ken",
+                                            "id": "wng_385",
+                                            "type": "a082q9",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 0.969,
@@ -460,8 +460,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_654",
-                                            "type": "b9ken",
+                                            "id": "wng_654",
+                                            "type": "a082q9",
                                             "unit": "pc",
                                             "props": {
                                                 "pinX": false,

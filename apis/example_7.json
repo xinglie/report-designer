@@ -20,24 +20,24 @@
         },
         "g": [
             [
-                "mywmda5zdk_167",
-                "mywmda5zdk_168",
-                "mywmda5zdk_169",
-                "mywmda5zdk_172"
+                "wng_167",
+                "wng_168",
+                "wng_169",
+                "wng_172"
             ],
             [
-                "mywmda5zdk_170",
-                "mywmda5zdk_171"
+                "wng_170",
+                "wng_171"
             ],
             [
-                "mywmda5zdk_173",
-                "mywmda5zdk_174"
+                "wng_173",
+                "wng_174"
             ]
         ],
         "elements": [
             {
-                "id": "mywmda5zdk_167",
-                "type": "b9ken",
+                "id": "wng_167",
+                "type": "a082q9",
                 "unit": "in",
                 "props": {
                     "x": 0.177,
@@ -74,8 +74,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_168",
-                "type": "b9ken",
+                "id": "wng_168",
+                "type": "a082q9",
                 "unit": "in",
                 "props": {
                     "pinX": false,
@@ -114,8 +114,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_169",
-                "type": "b9ken",
+                "id": "wng_169",
+                "type": "a082q9",
                 "unit": "in",
                 "props": {
                     "pinX": false,
@@ -154,8 +154,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_170",
-                "type": "ba2nw",
+                "id": "wng_170",
+                "type": "a08l2k",
                 "unit": "in",
                 "props": {
                     "x": 3.083,
@@ -178,8 +178,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_171",
-                "type": "ba2nw",
+                "id": "wng_171",
+                "type": "a08l2k",
                 "unit": "in",
                 "props": {
                     "x": 5.823,
@@ -202,8 +202,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_172",
-                "type": "b9ken",
+                "id": "wng_172",
+                "type": "a082q9",
                 "unit": "in",
                 "props": {
                     "x": 2.656,
@@ -240,8 +240,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_173",
-                "type": "b9ken",
+                "id": "wng_173",
+                "type": "a082q9",
                 "unit": "in",
                 "props": {
                     "x": 0.896,
@@ -278,8 +278,8 @@
                 }
             },
             {
-                "id": "mywmda5zdk_174",
-                "type": "ba2nw",
+                "id": "wng_174",
+                "type": "a08l2k",
                 "unit": "in",
                 "props": {
                     "x": 0.781,

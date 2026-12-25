@@ -30,8 +30,8 @@
         },
         "elements": [
             {
-                "id": "mywmda5zdk_ltqurchb278",
-                "type": "a1yb5",
+                "id": "wng_ltqurchb278",
+                "type": "yxbz2",
                 "unit": "mm",
                 "props": {
                     "bind": {
@@ -46,8 +46,8 @@
                                     "width": 85.616,
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_ltqurchb334",
-                                            "type": "b9ken",
+                                            "id": "wng_ltqurchb334",
+                                            "type": "a082q9",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 6.861,
@@ -88,8 +88,8 @@
                                             }
                                         },
                                         {
-                                            "id": "mywmda5zdk_ltqurchb335",
-                                            "type": "b9ken",
+                                            "id": "wng_ltqurchb335",
+                                            "type": "a082q9",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 6.861,
@@ -130,8 +130,8 @@
                                             }
                                         },
                                         {
-                                            "id": "mywmda5zdk_ltqurchb336",
-                                            "type": "b9ken",
+                                            "id": "wng_ltqurchb336",
+                                            "type": "a082q9",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 7.192,
@@ -172,8 +172,8 @@
                                             }
                                         },
                                         {
-                                            "id": "mywmda5zdk_ltqurchb372",
-                                            "type": "ba2nw",
+                                            "id": "wng_ltqurchb372",
+                                            "type": "a08l2k",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 47.958,

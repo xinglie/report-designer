@@ -21,8 +21,8 @@
         "g": [],
         "elements": [
             {
-                "id": "mywmda5zdk_335",
-                "type": "a0fje",
+                "id": "wng_335",
+                "type": "yu9x8",
                 "unit": "px",
                 "props": {
                     "rows": [
@@ -57,8 +57,8 @@
                                     "usage": "",
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_336",
-                                            "type": "a0xsn",
+                                            "id": "wng_336",
+                                            "type": "yus9j",
                                             "unit": "px",
                                             "props": {
                                                 "rows": [
@@ -211,8 +211,8 @@
                                             }
                                         },
                                         {
-                                            "id": "mywmda5zdk_386",
-                                            "type": "b9ken",
+                                            "id": "wng_386",
+                                            "type": "a082q9",
                                             "unit": "px",
                                             "props": {
                                                 "pinX": false,
@@ -591,8 +591,8 @@
                                     "usage": "",
                                     "elements": [
                                         {
-                                            "id": "mywmda5zdk_337",
-                                            "type": "b9ken",
+                                            "id": "wng_337",
+                                            "type": "a082q9",
                                             "unit": "px",
                                             "props": {
                                                 "x": 32,

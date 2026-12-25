@@ -33,8 +33,8 @@
         "elements": [
             {
                 "v": "202602061214",
-                "id": "mywmda5zdk_mlajozkj181",
-                "type": "arb5n",
+                "id": "wng_mlajozkj181",
+                "type": "zmaq1",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -46,7 +46,7 @@
                     "rotate": 0,
                     "image": "./resources/header.png",
                     "bind": {},
-                    "arb5n": "no-repeat",
+                    "zmaq1": "no-repeat",
                     "radius": "0% 0% 0% 0%/0% 0% 0% 0%",
                     "imageWidth": 1920,
                     "imageHeight": 100,
@@ -58,8 +58,8 @@
             },
             {
                 "v": "202602061214",
-                "id": "mywmda5zdk_mlakcicw250",
-                "type": "b9ken",
+                "id": "wng_mlakcicw250",
+                "type": "a082q9",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -94,8 +94,8 @@
             },
             {
                 "v": "202602061214",
-                "id": "mywmda5zdk_mlapkf54416",
-                "type": "a70vn",
+                "id": "wng_mlapkf54416",
+                "type": "z4z3n",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -107,8 +107,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "mywmda5zdk_mlapkf54495",
-                                            "type": "chart/ai6j5",
+                                            "id": "wng_mlapkf54495",
+                                            "type": "chart/zfoa2",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -149,8 +149,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "mywmda5zdk_mlapkf54507",
-                                            "type": "chart/aj71n",
+                                            "id": "wng_mlapkf54507",
+                                            "type": "chart/zg6md",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -191,7 +191,7 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "mywmda5zdk_mlapkf54756",
+                                            "id": "wng_mlapkf54756",
                                             "type": "chart/cscatter",
                                             "unit": "px",
                                             "props": {
@@ -254,8 +254,8 @@
             },
             {
                 "v": "202602061214",
-                "id": "mywmda5zdk_mlapkf54445",
-                "type": "a70vn",
+                "id": "wng_mlapkf54445",
+                "type": "z4z3n",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -267,8 +267,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "mywmda5zdk_mlapkf54501",
-                                            "type": "chart/ak7k5",
+                                            "id": "wng_mlapkf54501",
+                                            "type": "chart/zh7az",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -309,8 +309,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "mywmda5zdk_mlapkf54504",
-                                            "type": "chart/axe8n",
+                                            "id": "wng_mlapkf54504",
+                                            "type": "chart/zug6x",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -372,8 +372,8 @@
             },
             {
                 "v": "202602061214",
-                "id": "mywmda5zdk_mlapkf54681",
-                "type": "a6ime",
+                "id": "wng_mlapkf54681",
+                "type": "z4grc",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -385,8 +385,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "mywmda5zdk_mldg1pkf222",
-                                            "type": "chart/aj71n",
+                                            "id": "wng_mldg1pkf222",
+                                            "type": "chart/zg6md",
                                             "unit": "px",
                                             "props": {
                                                 "x": 0,
