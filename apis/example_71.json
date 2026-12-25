@@ -32,8 +32,8 @@
         "elements": [
             {
                 "v": "202602061214",
-                "id": "wng_lv1yoyfn445",
-                "type": "z4grc",
+                "id": "otm2_lv1yoyfn445",
+                "type": "a1v0d",
                 "unit": "mm",
                 "props": {
                     "readonly": false,
@@ -66,8 +66,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_lv1z6ded259",
-                                            "type": "chart/zjr0i",
+                                            "id": "otm2_lv1z6ded259",
+                                            "type": "chart/a5bwd",
                                             "unit": "mm",
                                             "props": {
                                                 "readonly": false,
@@ -89,8 +89,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_lv1yoyfn570",
-                                            "type": "chart/zg6md",
+                                            "id": "otm2_lv1yoyfn570",
+                                            "type": "chart/a4r31",
                                             "unit": "mm",
                                             "props": {
                                                 "readonly": false,
@@ -138,8 +138,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_lv1z7dt4245",
-                                            "type": "chart/a0d65b",
+                                            "id": "otm2_lv1z7dt4245",
+                                            "type": "chart/abz9p",
                                             "unit": "mm",
                                             "props": {
                                                 "readonly": false,
@@ -215,7 +215,7 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_mlbn4z8k288",
+                                            "id": "otm2_mlbn4z8k288",
                                             "type": "chart/cscatter",
                                             "unit": "mm",
                                             "props": {

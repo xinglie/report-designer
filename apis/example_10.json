@@ -20,8 +20,8 @@
         "g": [],
         "elements": [
             {
-                "id": "wng_203",
-                "type": "z6i4k",
+                "id": "otm2_203",
+                "type": "a2ftp",
                 "unit": "mm",
                 "props": {
                     "x": 14.55,
@@ -42,8 +42,8 @@
                 }
             },
             {
-                "id": "wng_204",
-                "type": "z2fe4",
+                "id": "otm2_204",
+                "type": "a1a71",
                 "unit": "mm",
                 "props": {
                     "pinX": true,
@@ -56,8 +56,8 @@
                                     "width": 209.26,
                                     "elements": [
                                         {
-                                            "id": "wng_217",
-                                            "type": "z815h",
+                                            "id": "otm2_217",
+                                            "type": "a2vfp",
                                             "unit": "mm",
                                             "props": {
                                                 "ext": {},
@@ -117,8 +117,8 @@
                 }
             },
             {
-                "id": "wng_205",
-                "type": "z1x1t",
+                "id": "otm2_205",
+                "type": "a14zp",
                 "unit": "mm",
                 "props": {
                     "pinX": true,

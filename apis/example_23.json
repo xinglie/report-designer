@@ -33,8 +33,8 @@
         },
         "elements": [
             {
-                "id": "wng_303",
-                "type": "yxbz2",
+                "id": "otm2_303",
+                "type": "a0k6d",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -51,8 +51,8 @@
                                     "width": 300,
                                     "elements": [
                                         {
-                                            "id": "wng_307",
-                                            "type": "a07kdy",
+                                            "id": "otm2_307",
+                                            "type": "a9t7p",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -85,8 +85,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_342",
-                                            "type": "a07kdy",
+                                            "id": "otm2_342",
+                                            "type": "a9t7p",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -121,8 +121,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_348",
-                                            "type": "a0721n",
+                                            "id": "otm2_348",
+                                            "type": "a9o0d",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -162,8 +162,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_368",
-                                            "type": "a082q9",
+                                            "id": "otm2_368",
+                                            "type": "a9yf1",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,

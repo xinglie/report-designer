@@ -30,8 +30,8 @@
         },
         "elements": [
             {
-                "id": "wng_lt6y4vct327",
-                "type": "yvsy5",
+                "id": "otm2_lt6y4vct327",
+                "type": "a0ez1",
                 "unit": "mm",
                 "props": {
                     "bind": {
@@ -79,8 +79,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_lt6y4vct562",
-                                            "type": "a082q9",
+                                            "id": "otm2_lt6y4vct562",
+                                            "type": "a9yf1",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 0,
@@ -123,8 +123,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_lt6y4vct632",
-                                            "type": "a082q9",
+                                            "id": "otm2_lt6y4vct632",
+                                            "type": "a9yf1",
                                             "unit": "mm",
                                             "props": {
                                                 "x": -2.401,
@@ -172,8 +172,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_lt6y4vct349",
-                                            "type": "a082q9",
+                                            "id": "otm2_lt6y4vct349",
+                                            "type": "a9yf1",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 4.622,
@@ -214,8 +214,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_lt6y4vct369",
-                                            "type": "a082q9",
+                                            "id": "otm2_lt6y4vct369",
+                                            "type": "a9yf1",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 4.622,
@@ -256,8 +256,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_lt6y4vct823",
-                                            "type": "a082q9",
+                                            "id": "otm2_lt6y4vct823",
+                                            "type": "a9yf1",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 4.953,
@@ -310,8 +310,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_lt6y4vct747",
-                                            "type": "a08l2k",
+                                            "id": "otm2_lt6y4vct747",
+                                            "type": "aa3md",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 8.922,

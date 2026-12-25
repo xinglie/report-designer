@@ -21,8 +21,8 @@
         "g": [],
         "elements": [
             {
-                "id": "wng_353",
-                "type": "yvsy5",
+                "id": "otm2_353",
+                "type": "a0ez1",
                 "unit": "pc",
                 "props": {
                     "rows": [
@@ -39,8 +39,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_591",
-                                            "type": "a082q9",
+                                            "id": "otm2_591",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 10.578,
@@ -94,8 +94,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_481",
-                                            "type": "a082q9",
+                                            "id": "otm2_481",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 0.313,
@@ -144,8 +144,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_535",
-                                            "type": "a082q9",
+                                            "id": "otm2_535",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "pinX": false,
@@ -196,8 +196,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_563",
-                                            "type": "a082q9",
+                                            "id": "otm2_563",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "pinX": false,
@@ -253,8 +253,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_364",
-                                            "type": "a082q9",
+                                            "id": "otm2_364",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 0.656,
@@ -308,8 +308,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_382",
-                                            "type": "a082q9",
+                                            "id": "otm2_382",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 0.688,
@@ -363,8 +363,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_385",
-                                            "type": "a082q9",
+                                            "id": "otm2_385",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 0.969,
@@ -460,8 +460,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_654",
-                                            "type": "a082q9",
+                                            "id": "otm2_654",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "pinX": false,

@@ -33,8 +33,8 @@
         "elements": [
             {
                 "v": "202602061214",
-                "id": "wng_mlajozkj181",
-                "type": "zmaq1",
+                "id": "otm2_mlajozkj181",
+                "type": "a5wpp",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -46,7 +46,7 @@
                     "rotate": 0,
                     "image": "./resources/header.png",
                     "bind": {},
-                    "zmaq1": "no-repeat",
+                    "a5wpp": "no-repeat",
                     "radius": "0% 0% 0% 0%/0% 0% 0% 0%",
                     "imageWidth": 1920,
                     "imageHeight": 100,
@@ -58,8 +58,8 @@
             },
             {
                 "v": "202602061214",
-                "id": "wng_mlakcicw250",
-                "type": "a082q9",
+                "id": "otm2_mlakcicw250",
+                "type": "a9yf1",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -94,8 +94,8 @@
             },
             {
                 "v": "202602061214",
-                "id": "wng_mlapkf54416",
-                "type": "z4z3n",
+                "id": "otm2_mlapkf54416",
+                "type": "a207p",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -107,8 +107,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_mlapkf54495",
-                                            "type": "chart/zfoa2",
+                                            "id": "otm2_mlapkf54495",
+                                            "type": "chart/a4lvp",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -149,8 +149,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_mlapkf54507",
-                                            "type": "chart/zg6md",
+                                            "id": "otm2_mlapkf54507",
+                                            "type": "chart/a4r31",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -191,7 +191,7 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_mlapkf54756",
+                                            "id": "otm2_mlapkf54756",
                                             "type": "chart/cscatter",
                                             "unit": "px",
                                             "props": {
@@ -254,8 +254,8 @@
             },
             {
                 "v": "202602061214",
-                "id": "wng_mlapkf54445",
-                "type": "z4z3n",
+                "id": "otm2_mlapkf54445",
+                "type": "a207p",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -267,8 +267,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_mlapkf54501",
-                                            "type": "chart/zh7az",
+                                            "id": "otm2_mlapkf54501",
+                                            "type": "chart/a4wad",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -309,8 +309,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_mlapkf54504",
-                                            "type": "chart/zug6x",
+                                            "id": "otm2_mlapkf54504",
+                                            "type": "chart/a6rxp",
                                             "unit": "px",
                                             "props": {
                                                 "readonly": false,
@@ -372,8 +372,8 @@
             },
             {
                 "v": "202602061214",
-                "id": "wng_mlapkf54681",
-                "type": "z4grc",
+                "id": "otm2_mlapkf54681",
+                "type": "a1v0d",
                 "unit": "px",
                 "props": {
                     "readonly": false,
@@ -385,8 +385,8 @@
                                     "elements": [
                                         {
                                             "v": "202602061214",
-                                            "id": "wng_mldg1pkf222",
-                                            "type": "chart/zg6md",
+                                            "id": "otm2_mldg1pkf222",
+                                            "type": "chart/a4r31",
                                             "unit": "px",
                                             "props": {
                                                 "x": 0,

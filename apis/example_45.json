@@ -34,8 +34,8 @@
         },
         "elements": [
             {
-                "id": "wng_60",
-                "type": "z7it6",
+                "id": "otm2_60",
+                "type": "a2q8d",
                 "unit": "cm",
                 "props": {
                     "readonly": false,
@@ -48,7 +48,7 @@
                     "text": "{#}_{#}",
                     "type": "text",
                     "rule": {
-                        "type": "z7it6",
+                        "type": "a2q8d",
                         "fx": "AP",
                         "step": 1,
                         "start": 1
@@ -80,8 +80,8 @@
                 }
             },
             {
-                "id": "wng_61",
-                "type": "z7it6",
+                "id": "otm2_61",
+                "type": "a2q8d",
                 "unit": "cm",
                 "props": {
                     "readonly": false,
@@ -96,7 +96,7 @@
                     "text": "LABEL-{#}",
                     "type": "text",
                     "rule": {
-                        "type": "z7it6",
+                        "type": "a2q8d",
                         "fx": "AP",
                         "step": 1,
                         "start": 1
@@ -128,8 +128,8 @@
                 }
             },
             {
-                "id": "wng_62",
-                "type": "a082q9",
+                "id": "otm2_62",
+                "type": "a9yf1",
                 "unit": "cm",
                 "props": {
                     "readonly": false,

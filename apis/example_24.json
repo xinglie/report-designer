@@ -20,8 +20,8 @@
         "g": [],
         "elements": [
             {
-                "id": "wng_131",
-                "type": "yxbz2",
+                "id": "otm2_131",
+                "type": "a0k6d",
                 "unit": "px",
                 "props": {
                     "rows": [
@@ -32,8 +32,8 @@
                                     "width": 328,
                                     "elements": [
                                         {
-                                            "id": "wng_195",
-                                            "type": "a082q9",
+                                            "id": "otm2_195",
+                                            "type": "a9yf1",
                                             "unit": "px",
                                             "props": {
                                                 "x": 30,
@@ -75,8 +75,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_424",
-                                            "type": "a08l2k",
+                                            "id": "otm2_424",
+                                            "type": "aa3md",
                                             "unit": "px",
                                             "props": {
                                                 "x": 239,
@@ -104,8 +104,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_139",
-                                            "type": "a082q9",
+                                            "id": "otm2_139",
+                                            "type": "a9yf1",
                                             "unit": "px",
                                             "props": {
                                                 "x": 29,

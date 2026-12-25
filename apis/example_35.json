@@ -32,8 +32,8 @@
         },
         "elements": [
             {
-                "id": "wng_56",
-                "type": "yu9x8",
+                "id": "otm2_56",
+                "type": "a04kd",
                 "unit": "px",
                 "props": {
                     "rows": [
@@ -67,8 +67,8 @@
                                     "textContent": "",
                                     "elements": [
                                         {
-                                            "id": "wng_57",
-                                            "type": "yus9j",
+                                            "id": "otm2_57",
+                                            "type": "a09rp",
                                             "unit": "px",
                                             "props": {
                                                 "full": false,
@@ -757,8 +757,8 @@
                                     "textContent": "",
                                     "elements": [
                                         {
-                                            "id": "wng_58",
-                                            "type": "yus9j",
+                                            "id": "otm2_58",
+                                            "type": "a09rp",
                                             "unit": "px",
                                             "props": {
                                                 "full": false,
@@ -1002,8 +1002,8 @@
                 }
             },
             {
-                "id": "wng_59",
-                "type": "z815h",
+                "id": "otm2_59",
+                "type": "a2vfp",
                 "unit": "px",
                 "props": {
                     "x": 491,
@@ -1035,8 +1035,8 @@
                 }
             },
             {
-                "id": "wng_60",
-                "type": "z815h",
+                "id": "otm2_60",
+                "type": "a2vfp",
                 "unit": "px",
                 "props": {
                     "x": 11,

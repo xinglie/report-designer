@@ -24,8 +24,8 @@
         "g": [],
         "elements": [
             {
-                "id": "wng_lfxf57u2119",
-                "type": "z2fe4",
+                "id": "otm2_lfxf57u2119",
+                "type": "a1a71",
                 "unit": "mm",
                 "props": {
                     "rows": [
@@ -36,8 +36,8 @@
                                     "width": 209.79,
                                     "elements": [
                                         {
-                                            "id": "wng_lfxf57u2141",
-                                            "type": "z0e0w",
+                                            "id": "otm2_lfxf57u2141",
+                                            "type": "a0pdp",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 2.15,
@@ -99,8 +99,8 @@
                 }
             },
             {
-                "id": "wng_lfxf57u2125",
-                "type": "z1x1t",
+                "id": "otm2_lfxf57u2125",
+                "type": "a14zp",
                 "unit": "mm",
                 "props": {
                     "rows": [
@@ -141,8 +141,8 @@
                 }
             },
             {
-                "id": "wng_lfxf57u2175",
-                "type": "a11mjz",
+                "id": "otm2_lfxf57u2175",
+                "type": "amj51",
                 "unit": "mm",
                 "props": {
                     "x": 13.68,
@@ -158,8 +158,8 @@
                 }
             },
             {
-                "id": "wng_lfxf57u2191",
-                "type": "a1147o",
+                "id": "otm2_lfxf57u2191",
+                "type": "am8qd",
                 "unit": "mm",
                 "props": {
                     "x": 81.29,
@@ -177,8 +177,8 @@
                 }
             },
             {
-                "id": "wng_lfxf57u2216",
-                "type": "a1147o",
+                "id": "otm2_lfxf57u2216",
+                "type": "am8qd",
                 "unit": "mm",
                 "props": {
                     "x": 41.6,
@@ -196,8 +196,8 @@
                 }
             },
             {
-                "id": "wng_lfxf57u2221",
-                "type": "a11mjz",
+                "id": "otm2_lfxf57u2221",
+                "type": "amj51",
                 "unit": "mm",
                 "props": {
                     "x": 101.12,

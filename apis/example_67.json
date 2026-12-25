@@ -30,8 +30,8 @@
         },
         "elements": [
             {
-                "id": "wng_ltqurchb278",
-                "type": "yxbz2",
+                "id": "otm2_ltqurchb278",
+                "type": "a0k6d",
                 "unit": "mm",
                 "props": {
                     "bind": {
@@ -46,8 +46,8 @@
                                     "width": 85.616,
                                     "elements": [
                                         {
-                                            "id": "wng_ltqurchb334",
-                                            "type": "a082q9",
+                                            "id": "otm2_ltqurchb334",
+                                            "type": "a9yf1",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 6.861,
@@ -88,8 +88,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_ltqurchb335",
-                                            "type": "a082q9",
+                                            "id": "otm2_ltqurchb335",
+                                            "type": "a9yf1",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 6.861,
@@ -130,8 +130,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_ltqurchb336",
-                                            "type": "a082q9",
+                                            "id": "otm2_ltqurchb336",
+                                            "type": "a9yf1",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 7.192,
@@ -172,8 +172,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_ltqurchb372",
-                                            "type": "a08l2k",
+                                            "id": "otm2_ltqurchb372",
+                                            "type": "aa3md",
                                             "unit": "mm",
                                             "props": {
                                                 "x": 47.958,

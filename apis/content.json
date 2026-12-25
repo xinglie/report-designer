@@ -21,8 +21,8 @@
         "g": [],
         "elements": [
             {
-                "id": "wng_335",
-                "type": "yu9x8",
+                "id": "otm2_335",
+                "type": "a04kd",
                 "unit": "px",
                 "props": {
                     "rows": [
@@ -57,8 +57,8 @@
                                     "usage": "",
                                     "elements": [
                                         {
-                                            "id": "wng_336",
-                                            "type": "yus9j",
+                                            "id": "otm2_336",
+                                            "type": "a09rp",
                                             "unit": "px",
                                             "props": {
                                                 "rows": [
@@ -211,8 +211,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_386",
-                                            "type": "a082q9",
+                                            "id": "otm2_386",
+                                            "type": "a9yf1",
                                             "unit": "px",
                                             "props": {
                                                 "pinX": false,
@@ -591,8 +591,8 @@
                                     "usage": "",
                                     "elements": [
                                         {
-                                            "id": "wng_337",
-                                            "type": "a082q9",
+                                            "id": "otm2_337",
+                                            "type": "a9yf1",
                                             "unit": "px",
                                             "props": {
                                                 "x": 32,

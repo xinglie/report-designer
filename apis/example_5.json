@@ -21,8 +21,8 @@
         "g": [],
         "elements": [
             {
-                "id": "wng_141",
-                "type": "z815h",
+                "id": "otm2_141",
+                "type": "a2vfp",
                 "unit": "pc",
                 "props": {
                     "ext": {
@@ -52,8 +52,8 @@
                 }
             },
             {
-                "id": "wng_142",
-                "type": "z815h",
+                "id": "otm2_142",
+                "type": "a2vfp",
                 "unit": "pc",
                 "props": {
                     "ext": {
@@ -83,8 +83,8 @@
                 }
             },
             {
-                "id": "wng_190",
-                "type": "yvsy5",
+                "id": "otm2_190",
+                "type": "a0ez1",
                 "unit": "pc",
                 "props": {
                     "rows": [
@@ -150,8 +150,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_208",
-                                            "type": "a082q9",
+                                            "id": "otm2_208",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 1.781,
@@ -205,8 +205,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_236",
-                                            "type": "a082q9",
+                                            "id": "otm2_236",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 1.281,
@@ -260,8 +260,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_233",
-                                            "type": "a082q9",
+                                            "id": "otm2_233",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 3.969,
@@ -315,8 +315,8 @@
                                     "bBottom": true,
                                     "elements": [
                                         {
-                                            "id": "wng_228",
-                                            "type": "a082q9",
+                                            "id": "otm2_228",
+                                            "type": "a9yf1",
                                             "unit": "pc",
                                             "props": {
                                                 "x": 3.094,

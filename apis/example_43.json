@@ -18,8 +18,8 @@
         "g": [],
         "elements": [
             {
-                "id": "wng_133",
-                "type": "z2fe4",
+                "id": "otm2_133",
+                "type": "a1a71",
                 "props": {
                     "rows": [
                         {
@@ -29,8 +29,8 @@
                                     "width": 791,
                                     "elements": [
                                         {
-                                            "id": "wng_142",
-                                            "type": "z815h",
+                                            "id": "otm2_142",
+                                            "type": "a2vfp",
                                             "props": {
                                                 "ext": {},
                                                 "x": 580,
@@ -87,8 +87,8 @@
                 }
             },
             {
-                "id": "wng_360",
-                "type": "z1x1t",
+                "id": "otm2_360",
+                "type": "a14zp",
                 "props": {
                     "rows": [
                         {
@@ -98,8 +98,8 @@
                                     "width": 791,
                                     "elements": [
                                         {
-                                            "id": "wng_387",
-                                            "type": "a093ev",
+                                            "id": "otm2_387",
+                                            "type": "aa8tp",
                                             "props": {
                                                 "x": 44,
                                                 "y": 10,
@@ -113,8 +113,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_533",
-                                            "type": "a093ev",
+                                            "id": "otm2_533",
+                                            "type": "aa8tp",
                                             "props": {
                                                 "x": 451,
                                                 "y": 10,
@@ -128,8 +128,8 @@
                                             }
                                         },
                                         {
-                                            "id": "wng_571",
-                                            "type": "a082q9",
+                                            "id": "otm2_571",
+                                            "type": "a9yf1",
                                             "props": {
                                                 "x": 273,
                                                 "y": -17,
@@ -191,8 +191,8 @@
                 }
             },
             {
-                "id": "wng_607",
-                "type": "a082q9",
+                "id": "otm2_607",
+                "type": "a9yf1",
                 "props": {
                     "x": 283,
                     "y": 58,
@@ -222,8 +222,8 @@
                 }
             },
             {
-                "id": "wng_653",
-                "type": "a08l2k",
+                "id": "otm2_653",
+                "type": "aa3md",
                 "props": {
                     "x": 266,
                     "y": 115,
@@ -243,8 +243,8 @@
                 }
             },
             {
-                "id": "wng_691",
-                "type": "a082q9",
+                "id": "otm2_691",
+                "type": "a9yf1",
                 "props": {
                     "x": 267,
                     "y": 938,
@@ -274,8 +274,8 @@
                 }
             },
             {
-                "id": "wng_710",
-                "type": "yu9x8",
+                "id": "otm2_710",
+                "type": "a04kd",
                 "props": {
                     "rows": [
                         {
